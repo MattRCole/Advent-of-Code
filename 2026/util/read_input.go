@@ -3,6 +3,7 @@ package util
 import (
 	"fmt"
 	"os"
+	"strings"
 )
 
 func ReadInput(day int) (string, error) {
@@ -10,5 +11,5 @@ func ReadInput(day int) (string, error) {
 	if err != nil {
 		return "", err
 	}
-	return string(b), err
+	return strings.TrimSuffix(string(b), "\n"), err
 }
